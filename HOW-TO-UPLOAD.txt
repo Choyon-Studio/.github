@@ -1,0 +1,18 @@
+CHOYON STUDIO - GITHUB ORGANIZATION PROFILE
+
+1. Extract this ZIP.
+2. Open your GitHub Organization's public repository named: .github
+3. Upload the CONTENTS of this extracted package to the repository root.
+   - README.md must be at the root.
+   - assets/ must be at the root and contain banner.svg and emblem.png.
+4. Commit the changes.
+
+Expected repository structure:
+.github/
+  README.md
+  HOW-TO-UPLOAD.txt
+  assets/
+    banner.svg
+    emblem.png
+
+Do not upload an extra enclosing folder.
