@@ -1,18 +1,25 @@
-CHOYON STUDIO - GITHUB ORGANIZATION PROFILE
+CHOYON STUDIO — VISUAL ORGANIZATION README KIT
 
-1. Extract this ZIP.
-2. Open your GitHub Organization's public repository named: .github
-3. Upload the CONTENTS of this extracted package to the repository root.
-   - README.md must be at the root.
-   - assets/ must be at the root and contain banner.svg and emblem.png.
-4. Commit the changes.
+UPLOAD
+1. Open the public repository: https://github.com/Choyon-Studio/.github
+2. Upload README.md and the complete assets/ folder to the repository root.
+3. Commit to the default branch.
+4. Open https://github.com/Choyon-Studio and view the Overview tab.
 
-Expected repository structure:
-.github/
-  README.md
-  HOW-TO-UPLOAD.txt
-  assets/
-    banner.svg
-    emblem.png
+ROOT STRUCTURE
+README.md
+assets/
+  hero.svg
+  divider.svg
+  emblem.png
+  motion-preview.gif
+  studio-motion-preview.mp4
+  motion-preview.svg
 
-Do not upload an extra enclosing folder.
+IMPORTANT
+- Do not upload the parent folder. README.md and assets/ must sit at repository root.
+- Keep the assets folder name exactly as written; README paths depend on it.
+- Three visual research images are loaded from Unsplash and need internet access. Their photographers and source pages are credited in README.md.
+- The GIF and MP4 are an original studio identity motion concept, not a client case study or a claim of completed commercial work.
+- External icon badges are loaded from skillicons.dev and shields.io.
+- Replace the public contact email if you decide to use a dedicated studio address.
